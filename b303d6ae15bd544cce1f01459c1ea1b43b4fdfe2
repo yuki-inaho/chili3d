@@ -1,0 +1,7 @@
+PR: https://github.com/yuki-inaho/chili3d/pull/1
+
+Merged feature/measure-selection-metadata into main. The PR exposes Measure Select owner/index/value metadata through runtime measureItems and DOM dataset fields, adds Rstest coverage, includes test-only Node 20.20 runtime setup, and commits skills/claude-tmux-review-bridge for reusable tmux Claude review loops.
+
+Validation before merge: Biome clean, targeted Rstest 6/6 passed, full Rstest 884/884 passed, production build succeeded with existing asset-size warning only, Playwright smoke confirmed API and DOM metadata. Claude Code fable review returned APPROVED.
+
+Detailed provenance note is also attached to head commit 1de715cdfd190f4edb97d1f6b079168de3744e91.
