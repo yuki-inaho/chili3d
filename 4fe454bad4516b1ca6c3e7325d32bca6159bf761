@@ -1,7 +1,0 @@
-Context: low_cost_robot XL430 arm inspection needed Chili3D Measure Select results to expose owner/index/value metadata for green highlighted measure selections.
-
-Review: tmux Claude Code review using model fable returned APPROVED. Adopted reviewer finding: dispose transformed edge / outer wire copies before mesh-missing throws in edge/face paths.
-
-Validation: biome check clean for select.ts, measureSelect.test.ts, rstest.config.ts, rstest.setup.ts; targeted Rstest 6/6 passed; full Rstest 884/884 passed; production build succeeded with existing asset-size warning only. Playwright smoke confirmed API measureItems and DOM dataset metadata.
-
-Notes: rstest.setup.ts is test-only compatibility setup for Node 20.20.0 runtime gaps; production bundle is unchanged by these polyfills. Edge midpoint is a chord midpoint, not guaranteed to be a curve point or hole center.
