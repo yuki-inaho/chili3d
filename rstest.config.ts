@@ -5,6 +5,7 @@ import packages from "./package.json";
 export default defineConfig({
     exclude: ["**/cpp/**"],
     globals: true,
+    setupFiles: ["./rstest.setup.ts"],
     testEnvironment: "happy-dom",
     tools: {
         rspack: {
